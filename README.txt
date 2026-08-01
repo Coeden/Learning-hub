@@ -71,7 +71,7 @@ STEP 5 — UPDATE PAYSTACK KEY
 STEP 6 — CHANGE ADMIN PASSWORD (strongly recommended)
   Either set the ADMIN_PASSWORD environment variable in cPanel, OR
   open admin.php and change:
-    $admin_password = getenv('ADMIN_PASSWORD') ?: 'Admin4ukloole';
+    $admin_password = getenv('ADMIN_PASSWORD') ?: '';
   to a strong password.  Login is rate-limited (5 attempts → 5-min lock).
 
 STEP 7 — ENABLE HTTPS
